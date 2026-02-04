@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "declarationMap": true,
+    "emitDeclarationOnly": true,
+    "importHelpers": true,
+    "isolatedModules": true,
+    "lib": ["es2022", "dom"],
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "noEmitOnError": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noUnusedLocals": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "target": "es2022",
+    "jsx": "react-jsx",
+    "baseUrl": ".",
+    "paths": {
+      "@monorepo-prototype/types": ["libs/types/src/index.ts"],
+      "@monorepo-prototype/utils": ["libs/utils/src/index.ts"],
+      "@monorepo-prototype/design-system": ["libs/design-system/src/index.ts"]
+    },
+    "customConditions": ["@monorepo-prototype/source"]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "module": "esnext",
+    "types": ["node"],
+    "rootDir": "src",
+    "tsBuildInfoFile": "dist/tsconfig.app.tsbuildinfo",
+    "declaration": false,
+    "declarationMap": false,
+    "emitDeclarationOnly": false,
+    "composite": false
+  },
+  "include": ["src/**/*.ts", "../../libs/types/src/**/*.ts"],
+  "exclude": ["../../libs/types/src/**/*.spec.ts", "../../libs/types/src/**/*.test.ts"]
+}

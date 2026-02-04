@@ -1,0 +1,43 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/shell"
+    },
+    {
+      "path": "./apps/create"
+    },
+    {
+      "path": "./apps/delivery"
+    },
+    {
+      "path": "./apps/onboard"
+    },
+    {
+      "path": "./apps/reporting"
+    },
+    {
+      "path": "./apps/create-api"
+    },
+    {
+      "path": "./apps/delivery-api"
+    },
+    {
+      "path": "./apps/onboard-api"
+    },
+    {
+      "path": "./apps/reporting-api"
+    },
+    {
+      "path": "./libs/design-system"
+    },
+    {
+      "path": "./libs/types"
+    },
+    {
+      "path": "./libs/utils"
+    }
+  ]
+}
